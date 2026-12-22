@@ -1,0 +1,14 @@
+{
+  "name": "api-status-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free Node.js HTTP endpoint availability checker",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js config/endpoints.json",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
