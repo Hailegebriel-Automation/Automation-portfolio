@@ -1,48 +1,31 @@
-# Python Lead Intake Validator
+# Software Development Projects
 
-A small beginner-friendly Python project that checks lead information before it is added to a CRM or automation workflow.
+Three practical projects demonstrating Python, JavaScript, React, and Next.js through working features, readable code, validation, and documentation.
 
-## What it does
+## Projects
 
-- Trims unnecessary spaces from submitted values.
-- Normalizes email addresses to lowercase.
-- Checks that a name and email address are present.
-- Performs a basic email-format check.
-- Checks that an optional budget is a positive number.
-- Returns clear validation errors instead of silently accepting invalid data.
+### 1. Python — Lead Data Quality Tool
+A command-line CSV processing utility that normalizes lead records, validates required fields and budgets, detects duplicate emails, and separates accepted and rejected records.
 
-## Example
+**Technology:** Python 3.9+, CSV, argparse, pathlib, unittest  
+[Open project](./python-lead-data-quality/README.md)
 
-```python
-from lead_validator import validate_lead
+### 2. JavaScript — API Status Checker
+A Node.js command-line tool that checks configured HTTP endpoints, measures response time, handles timeout and network failures, and exports a JSON report.
 
-lead = {
-    "name": "  Alex Morgan ",
-    "email": " ALEX@example.com ",
-    "budget": "25000"
-}
+**Technology:** JavaScript (ES modules), Node.js 18+, Fetch API, node:test  
+[Open project](./javascript-api-status-checker/README.md)
 
-clean_lead, errors = validate_lead(lead)
+### 3. React / Next.js — Lead Desk
+A responsive lead management dashboard with summary metrics, search, status filters, lead creation, duplicate-email checks, status updates, and browser persistence.
 
-print(clean_lead)
-print(errors)
-```
+**Technology:** Next.js App Router, React, TypeScript, CSS  
+[Open project](./nextjs-lead-desk/README.md)
 
-Expected cleaned email: `alex@example.com`
+## Engineering approach
 
-## Run the tests
-
-Python 3.9 or newer is recommended. No third-party packages are required.
-
-```bash
-python -m unittest -v
-```
-
-## Project structure
-
-- `lead_validator.py` — validation and normalization functions.
-- `test_lead_validator.py` — unit tests using Python's built-in unittest framework.
-
-## Scope and limitations
-
-This is a learning and portfolio project. It demonstrates basic Python functions, dictionaries, string handling, conditional logic, validation, and unit testing. The email check is intentionally simple and is not a complete email verification service. It does not connect to a live CRM or send messages.
+- Keep each project focused on a clear use case.
+- Validate input and handle expected failures.
+- Use built-in test tools where practical.
+- Document setup, usage, and known limitations.
+- Avoid claiming deployment or production readiness where infrastructure is not included.
