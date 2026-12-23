@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How long do customers have to request a return?",
+    "relevant_document_ids": ["RETURNS_DOC"]
+  },
+  {
+    "question": "When are refunds sent to the customer?",
+    "relevant_document_ids": ["RETURNS_DOC"]
+  },
+  {
+    "question": "How long does standard delivery take?",
+    "relevant_document_ids": ["SHIPPING_DOC"]
+  },
+  {
+    "question": "What should a customer do if tracking has not changed?",
+    "relevant_document_ids": ["SHIPPING_DOC"]
+  },
+  {
+    "question": "How long does a password reset link remain valid?",
+    "relevant_document_ids": ["ACCOUNT_DOC"]
+  },
+  {
+    "question": "Can support ask a customer for their password?",
+    "relevant_document_ids": ["ACCOUNT_DOC"]
+  }
+]
