@@ -108,6 +108,12 @@ pytest -q
 
 ## Evaluation approach
 
+Run the deterministic retrieval benchmark from the project directory:
+
+```bash
+python scripts/evaluate.py
+```
+
 The included golden query set is labelled with expected document IDs. Retrieval is evaluated separately from answer generation using:
 
 - **Precision@K:** fraction of retrieved results that are relevant.
