@@ -1,0 +1,23 @@
+name: Python tests
+
+on:
+  push:
+    paths:
+      - "python-rag-knowledge-assistant/**"
+  pull_request:
+    paths:
+      - "python-rag-knowledge-assistant/**"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: python-rag-knowledge-assistant
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e ".[dev]"
+      - run: pytest -q
